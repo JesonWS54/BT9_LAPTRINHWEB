@@ -1,0 +1,24 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:sqlserver://localhost:1433;databaseName=SpringSecurityDB;encrypt=true;trustServerCertificate=true;integratedSecurity=true;authenticationScheme=nativeAuthentication
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+  
+  jpa:
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.SQLServerDialect
+    hibernate:
+      ddl-auto: none
+  
+  thymeleaf:
+    cache: false
+  
+  security:
+    user:
+      name: trung
+      password: 123
